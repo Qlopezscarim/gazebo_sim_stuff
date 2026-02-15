@@ -1,0 +1,55 @@
+<sdf version="1.6">
+  <world name="rf_world">
+    <model name="emitter">
+      <static>true</static>
+      <pose>0 0 1 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry>
+            <sphere><radius>0.2</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>1 0 0 1</ambient>
+            <diffuse>1 0 0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <plugin name="gz::sim::systems::PosePublisher" filename="libgz-sim-pose-publisher-system.so">
+        <ros>
+          <namespace>rf_world</namespace>
+          <remapping>pose/info:=tf</remapping>
+        </ros>
+	<use_pose_frame_id>true</use_pose_frame_id>
+	<publish_link_pose>true</publish_link_pose>
+	<publish_model_pose>true</publish_model_pose>
+	<publish_frame_id>true</publish_frame_id>
+      </plugin>
+    </model>
+    
+    <model name="observer">
+      <static>true</static>
+      <pose>5 0 3 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry>
+            <sphere><radius>0.2</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0 1 1</ambient>
+            <diffuse>0 0 1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <plugin name="gz::sim::systems::PosePublisher" filename="libgz-sim-pose-publisher">
+        <ros>
+          <namespace>rf_world</namespace>
+          <remapping>pose/info:=tf</remapping>
+        </ros>
+	<use_pose_frame_id>true</use_pose_frame_id>
+	<publish_link_pose>true</publish_link_pose>
+	<publish_model_pose>true</publish_model_pose>
+	<publish_frame_id>true</publish_frame_id>
+      </plugin>
+    </model>
+  </world>
+</sdf>

@@ -1,0 +1,17 @@
+ros2 launch ros_gz_sim gz_sim.launch.py gz_args:="/root/ros2_ws/rf_sim/worlds/two_points.world"
+
+# Build commands
+colcon build
+source install/setup.bash
+
+# Info commands
+ros2 pkg executables rf_sim
+colcon list
+ros2 pkg list
+
+#Exposing position data:
+ros2 run ros_gz_bridge parameter_bridge   /world/rf_world/pose/info@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V
+
+
+# Running the launch file:
+ros2 launch rf_sim rf_simulation.launch.py

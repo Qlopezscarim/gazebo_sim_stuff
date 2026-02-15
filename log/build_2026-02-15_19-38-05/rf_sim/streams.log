@@ -1,0 +1,22 @@
+[0.707s] Invoking command in '/root/ros2_ws/rf_sim': PYTHONPATH=/root/ros2_ws/build/rf_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/rf_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rf_sim build --build-base /root/ros2_ws/build/rf_sim/build install --record /root/ros2_ws/build/rf_sim/install.log --single-version-externally-managed install_data
+[0.937s] running egg_info
+[0.954s] writing ../build/rf_sim/rf_sim.egg-info/PKG-INFO
+[0.954s] writing dependency_links to ../build/rf_sim/rf_sim.egg-info/dependency_links.txt
+[0.955s] writing entry points to ../build/rf_sim/rf_sim.egg-info/entry_points.txt
+[0.955s] writing requirements to ../build/rf_sim/rf_sim.egg-info/requires.txt
+[0.955s] writing top-level names to ../build/rf_sim/rf_sim.egg-info/top_level.txt
+[0.988s] reading manifest file '../build/rf_sim/rf_sim.egg-info/SOURCES.txt'
+[0.989s] writing manifest file '../build/rf_sim/rf_sim.egg-info/SOURCES.txt'
+[0.989s] running build
+[0.989s] running build_py
+[0.989s] running install
+[0.995s] running install_lib
+[1.013s] running install_data
+[1.013s] copying launch/rf_simulation.launch.py -> /root/ros2_ws/install/rf_sim/share/rf_sim/launch
+[1.013s] running install_egg_info
+[1.030s] removing '/root/ros2_ws/install/rf_sim/lib/python3.12/site-packages/rf_sim-0.0.0-py3.12.egg-info' (and everything under it)
+[1.031s] Copying ../build/rf_sim/rf_sim.egg-info to /root/ros2_ws/install/rf_sim/lib/python3.12/site-packages/rf_sim-0.0.0-py3.12.egg-info
+[1.031s] running install_scripts
+[1.150s] Installing rf_node script to /root/ros2_ws/install/rf_sim/lib/rf_sim
+[1.150s] writing list of installed files to '/root/ros2_ws/build/rf_sim/install.log'
+[1.179s] Invoked command in '/root/ros2_ws/rf_sim' returned '0': PYTHONPATH=/root/ros2_ws/build/rf_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/rf_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rf_sim build --build-base /root/ros2_ws/build/rf_sim/build install --record /root/ros2_ws/build/rf_sim/install.log --single-version-externally-managed install_data

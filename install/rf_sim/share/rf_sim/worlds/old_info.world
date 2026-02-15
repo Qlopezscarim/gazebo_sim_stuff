@@ -1,0 +1,49 @@
+<sdf version="1.6">
+  <world name="rf_world">
+    <model name="emitter">
+      <static>true</static>
+      <pose>0 0 1 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry>
+            <sphere><radius>0.2</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>1 0 0 1</ambient>
+            <diffuse>1 0 0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <plugin name="emitter_pose_pub" filename="libignition-gazebo-pose-publisher-system.so">
+        <ros>
+          <namespace>rf_world</namespace>
+          <remapping>pose/info:=emitter/pose</remapping>
+        </ros>
+        <update_frequency>10</update_frequency>
+      </plugin>
+    </model>
+    
+    <model name="observer">
+      <static>true</static>
+      <pose>5 0 3 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry>
+            <sphere><radius>0.2</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0 1 1</ambient>
+            <diffuse>0 0 1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <plugin name="observer_pose_pub" filename="libignition-gazebo-pose-publisher-system.so">
+        <ros>
+          <namespace>rf_world</namespace>
+          <remapping>pose/info:=observer/pose</remapping>
+        </ros>
+        <update_frequency>10</update_frequency>
+      </plugin>
+    </model>
+  </world>
+</sdf>

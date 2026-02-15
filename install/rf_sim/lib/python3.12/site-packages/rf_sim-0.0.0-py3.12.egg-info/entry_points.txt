@@ -1,0 +1,2 @@
+[console_scripts]
+rf_node = rf_sim.rf_node:main
